@@ -1,0 +1,80 @@
+.settings-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tab-btn {
+  border: 1px solid rgba(66, 165, 245, 0.24);
+  background: rgba(255, 255, 255, 0.03);
+  color: #bbdefb;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: linear-gradient(135deg, #42a5f5, #1565c0);
+  color: #fff;
+}
+
+.tab-content-wrapper {
+  margin-top: 8px;
+}
+
+.settings-tab-content {
+  display: none;
+}
+
+.settings-tab-content.active {
+  display: block;
+}
+
+.settings-card {
+  display: grid;
+  gap: 18px;
+  padding: 24px;
+}
+
+.settings-card h3 {
+  margin: 0;
+}
+
+.checkbox-group,
+.radio-group {
+  color: #d6e4f5;
+}
+
+.checkbox-group label,
+.radio-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.shop-logo-preview {
+  display: block;
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(187, 222, 251, 0.16);
+}
+
+.settings-inline-date {
+  max-width: 220px;
+}
+
+.settings-inline-date.is-hidden {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .tab-btn {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

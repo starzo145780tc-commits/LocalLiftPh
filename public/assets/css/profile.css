@@ -1,0 +1,49 @@
+.profile-shell {
+  max-width: 860px;
+}
+
+.profile-form {
+  display: grid;
+  gap: 18px;
+}
+
+.profile-image-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+
+.profile-preview,
+.default-profile-icon {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+}
+
+.profile-preview {
+  object-fit: cover;
+  border: 3px solid rgba(187, 222, 251, 0.24);
+}
+
+.default-profile-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #42a5f5;
+  font-size: 96px;
+}
+
+.section-line {
+  width: 100%;
+  border: none;
+  border-top: 1px solid rgba(187, 222, 251, 0.08);
+}
+
+.subsection-heading h3 {
+  margin: 0 0 6px;
+}
+
+.subsection-heading p {
+  margin: 0;
+  color: #8fa7c4;
+}

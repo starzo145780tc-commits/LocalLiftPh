@@ -1,0 +1,148 @@
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.table-panel--scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-panel--scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-panel--scroll::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(143, 167, 196, 0.35);
+}
+
+.table-panel--scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.table-panel--scroll .seller-table {
+  min-width: 980px;
+}
+
+.order-products-cell {
+  min-width: 220px;
+}
+
+.order-products-title {
+  display: block;
+  color: #f8fafc;
+  font-size: 14px;
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.order-products-meta {
+  display: block;
+  margin-top: 4px;
+  color: #8fa7c4;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.status-chip.completed,
+.status-chip.delivered {
+  background: rgba(76, 175, 80, 0.14);
+  color: #9ae6a4;
+}
+
+.status-chip.processing,
+.status-chip.confirmed {
+  background: rgba(255, 193, 7, 0.14);
+  color: #ffe082;
+}
+
+.status-chip.shipped {
+  background: rgba(33, 150, 243, 0.14);
+  color: #90caf9;
+}
+
+.status-chip.pending {
+  background: rgba(255, 152, 0, 0.14);
+  color: #ffcc80;
+}
+
+.status-chip.cancelled {
+  background: rgba(255, 99, 132, 0.14);
+  color: #ffc0cb;
+}
+
+.table-select {
+  min-height: 36px;
+  padding: 0 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.8);
+  color: #f8fafc;
+}
+
+.seller-feedback.error-message {
+  color: #ffc0cb;
+}
+
+.seller-orders-pagination {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.seller-orders-pagination-meta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 18px;
+  border: 1px solid rgba(187, 222, 251, 0.12);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #8fa7c4;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.seller-orders-pagination-button {
+  min-width: 118px;
+}
+
+.seller-orders-pagination > :first-child {
+  justify-self: start;
+}
+
+.seller-orders-pagination > :last-child {
+  justify-self: end;
+}
+
+.seller-orders-pagination .is-disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .seller-orders-pagination {
+    grid-template-columns: 1fr;
+  }
+
+  .seller-orders-pagination-button,
+  .seller-orders-pagination > :first-child,
+  .seller-orders-pagination > :last-child {
+    justify-self: stretch;
+  }
+
+  .seller-orders-pagination-button {
+    width: 100%;
+  }
+}

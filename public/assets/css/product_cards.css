@@ -1,0 +1,211 @@
+
+.ratings {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.review-stars-display {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.review-stars-display i {
+  color: #ffd166;
+  /* yellow stars */
+  font-size: 14px;
+}
+
+.review-summary-chip {
+  display: flex;
+  align-items: center;
+}
+
+.review-summary-chip strong {
+  font-size: 14px;
+  color: #ffd166;
+}
+
+.product-card-grid {
+  align-items: stretch;
+}
+
+.product-card-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.market-product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: rgba(7, 15, 27, 0.84);
+  box-shadow: var(--shadow);
+  color: inherit;
+  transition: transform var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.market-product-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(66, 165, 245, 0.34);
+  background: rgba(11, 21, 35, 0.94);
+}
+
+.market-product-card.is-loading:hover {
+  transform: none;
+  border-color: var(--border);
+  background: rgba(7, 15, 27, 0.84);
+}
+
+.market-product-card__image {
+  flex: 0 0 auto;
+  aspect-ratio: 4 / 2.75;
+  overflow: hidden;
+}
+
+.market-product-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 320ms ease;
+}
+
+.market-product-card:hover .market-product-card__image img {
+  transform: scale(1.05);
+}
+
+.market-product-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  gap: 8px;
+  padding: 14px 14px 15px;
+}
+
+.market-product-card__badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 26px;
+  padding: 0 10px;
+  border: 1px solid rgba(187, 222, 251, 0.18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--accent);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.market-product-card__title {
+  margin: 0;
+  overflow: hidden;
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.35;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.market-product-card__subtitle {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.market-product-card__meta {
+  margin-top: 2px;
+}
+
+.market-product-card__meta-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.market-product-card__meta-line i {
+  color: #ffd166;
+}
+
+.market-product-card__price {
+  display: inline-flex;
+  align-items: center;
+  margin-top: auto;
+  color: #f8fbff;
+  font-size: 1.22rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  text-shadow: 0 0 18px rgba(66, 165, 245, 0.18);
+}
+
+.market-product-card--empty {
+  pointer-events: none;
+}
+
+.market-product-card--empty .market-product-card__body {
+  justify-content: center;
+}
+
+.market-product-card.is-loading .market-product-card__image {
+  background: rgba(10, 18, 31, 0.72);
+}
+
+.market-product-card.is-loading .market-product-card__badge {
+  min-width: 110px;
+  border-color: transparent;
+  background: transparent;
+}
+
+.market-product-card.is-loading .market-product-card__title {
+  width: min(82%, 220px);
+  min-height: 1.35em;
+  white-space: normal;
+}
+
+.market-product-card.is-loading .ratings {
+  width: 118px;
+  min-height: 22px;
+  border-radius: 999px;
+}
+
+.market-product-card.is-loading .ratings > * {
+  opacity: 0;
+}
+
+.market-product-card.is-loading .market-product-card__subtitle {
+  width: min(74%, 180px);
+  min-height: 1.45em;
+}
+
+.market-product-card.is-loading .market-product-card__meta {
+  width: min(88%, 210px);
+  min-height: 1.45em;
+  border-radius: 12px;
+}
+
+.market-product-card.is-loading .market-product-card__meta * {
+  opacity: 0;
+}
+
+.market-product-card.is-loading .market-product-card__price {
+  width: 96px;
+  min-height: 1.5em;
+  text-shadow: none;
+}
+
+@media (max-width: 640px) {
+  .market-product-card__body {
+    padding: 13px;
+  }
+}

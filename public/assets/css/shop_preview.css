@@ -1,0 +1,162 @@
+.shop-preview-card {
+  padding: 24px;
+}
+
+.shop-top {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+.shop-logo,
+.shop-logo-placeholder {
+  width: 112px;
+  height: 112px;
+  border-radius: 22px;
+}
+
+.shop-logo {
+  object-fit: cover;
+  border: 1px solid rgba(187, 222, 251, 0.16);
+}
+
+.shop-logo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(66, 165, 245, 0.12);
+  color: #42a5f5;
+  font-size: 42px;
+}
+
+.shop-main-info h3,
+.section-title-row h3,
+.product-preview-content h4 {
+  margin: 0;
+  color: #f5f9ff;
+}
+
+.shop-description,
+.shop-meta,
+.product-category,
+.product-stock {
+  color: #8fa7c4;
+}
+
+.shop-description {
+  margin: 10px 0 14px;
+  line-height: 1.8;
+}
+
+.shop-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.shop-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.preview-section {
+  display: grid;
+  gap: 16px;
+}
+
+.section-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.product-count {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: rgba(66, 165, 245, 0.14);
+  color: #bbdefb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.product-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.product-preview-card {
+  overflow: hidden;
+}
+
+.product-image-wrap {
+  height: 210px;
+}
+
+.product-image-wrap img,
+.product-image-placeholder {
+  width: 100%;
+  height: 100%;
+}
+
+.product-image-wrap img {
+  object-fit: cover;
+}
+
+.product-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.04);
+  color: #42a5f5;
+  font-size: 36px;
+}
+
+.product-preview-content {
+  display: grid;
+  gap: 8px;
+  padding: 18px;
+}
+
+.product-preview-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.product-price {
+  color: #f5f9ff;
+  font-weight: 700;
+}
+
+.empty-preview {
+  display: grid;
+  place-items: center;
+  min-height: 160px;
+  color: #8fa7c4;
+}
+
+@media (max-width: 980px) {
+  .product-preview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .shop-top,
+  .section-title-row,
+  .product-preview-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .product-preview-grid {
+    grid-template-columns: 1fr;
+  }
+}

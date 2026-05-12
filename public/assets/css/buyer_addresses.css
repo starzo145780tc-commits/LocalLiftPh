@@ -1,0 +1,554 @@
+/* assets/css/buyer_addresses.css */
+
+.address-page {
+  padding: 22px 0 18px;
+}
+
+.address-shell {
+  display: grid;
+  gap: 16px;
+}
+
+.checkout-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-soft);
+  font-size: 13px;
+}
+
+.checkout-breadcrumb a {
+  color: var(--accent);
+}
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02)),
+    rgba(7, 15, 27, 0.88);
+  box-shadow: var(--shadow);
+}
+
+.address-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 22px;
+  animation: rise-in 720ms ease both;
+}
+
+.hero-copy {
+  display: grid;
+  gap: 6px;
+}
+
+.hero-copy h1,
+.form-panel h2,
+.address-modal h2,
+.form-section-header h3,
+.empty-box h3,
+.address-card h3 {
+  color: var(--text);
+}
+
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.1vw, 1.9rem);
+}
+
+.hero-copy p,
+.form-heading p,
+.form-section-header p,
+.empty-box p,
+.address-phone,
+.address-content p,
+.field-note {
+  color: var(--text-muted);
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.hero-actions,
+.address-actions,
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero-actions {
+  justify-content: flex-end;
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.success-message,
+.error-summary {
+  padding: 12px 14px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+
+.success-message {
+  border: 1px solid rgba(76, 175, 80, 0.3);
+  background: rgba(76, 175, 80, 0.1);
+  color: #a7f2b2;
+}
+
+.error-summary {
+  border: 1px solid rgba(255, 120, 120, 0.24);
+  background: rgba(255, 99, 132, 0.1);
+  color: #ffd4d9;
+}
+
+.error-summary strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.error-summary ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+}
+
+.address-list,
+.address-form-shell,
+.address-form {
+  display: grid;
+  gap: 14px;
+}
+
+.address-card,
+.form-panel {
+  padding: 18px;
+}
+
+.address-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.address-card h3 {
+  margin-bottom: 4px;
+  font-size: 1.06rem;
+}
+
+.address-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border: 1px solid rgba(187, 222, 251, 0.2);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--accent);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.default-tag {
+  background: rgba(66, 165, 245, 0.14);
+}
+
+.address-content {
+  display: grid;
+  gap: 4px;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(66, 165, 245, 0.28);
+  border-radius: 999px;
+  font-size: 14px;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.action-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(66, 165, 245, 0.42);
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, var(--secondary), var(--primary));
+  color: var(--white);
+  box-shadow: var(--glow);
+}
+
+.secondary-btn {
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--accent);
+}
+
+.danger-btn {
+  background: rgba(255, 99, 132, 0.12);
+  border-color: rgba(255, 99, 132, 0.28);
+  color: #ffc0cb;
+}
+
+.empty-box {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+  padding: 22px;
+}
+
+.form-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.form-heading h2 {
+  margin: 6px 0 4px;
+  font-size: 1.45rem;
+}
+
+.form-heading--modal {
+  margin-bottom: 4px;
+}
+
+.form-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 12px;
+  border: 1px solid rgba(66, 165, 245, 0.28);
+  border-radius: 999px;
+  background: rgba(66, 165, 245, 0.12);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.form-section {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid rgba(187, 222, 251, 0.08);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.form-section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.form-section-header h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.form-group {
+  display: grid;
+  gap: 7px;
+}
+
+.form-group--full {
+  grid-column: 1 / -1;
+}
+
+.form-group label,
+.default-row span,
+.label-row span {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.required-dot {
+  color: #7cc8ff;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+  outline: none;
+}
+
+.form-group select {
+  appearance: none;
+  color-scheme: dark;
+  background-image:
+    linear-gradient(45deg, transparent 50%, rgba(187, 222, 251, 0.7) 50%),
+    linear-gradient(135deg, rgba(187, 222, 251, 0.7) 50%, transparent 50%);
+  background-position:
+    calc(100% - 20px) calc(50% - 3px),
+    calc(100% - 14px) calc(50% - 3px);
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+  padding-right: 34px;
+}
+
+.form-group select option {
+  color: var(--text);
+  background: #0f1726;
+}
+
+.form-group select option[disabled] {
+  color: var(--text-muted);
+}
+
+.form-group select:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.form-group textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: rgba(66, 165, 245, 0.52);
+  box-shadow: 0 0 0 3px rgba(66, 165, 245, 0.14);
+}
+
+.field-error {
+  color: #ffb0bc;
+  font-size: 12px;
+}
+
+.location-feedback {
+  margin: 0;
+}
+
+.default-row,
+.label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.label-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.label-buttons input {
+  display: none;
+}
+
+.label-buttons span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid rgba(187, 222, 251, 0.18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.label-buttons input:checked + span {
+  background: rgba(66, 165, 245, 0.14);
+  border-color: rgba(66, 165, 245, 0.36);
+  color: var(--accent);
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 26px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  transition: 0.3s ease;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  top: 3px;
+  left: 3px;
+  border-radius: 50%;
+  background: var(--white);
+  transition: 0.3s ease;
+}
+
+.switch input:checked + .slider {
+  background: var(--primary);
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+.form-actions {
+  justify-content: flex-end;
+}
+
+.save-btn {
+  min-width: 164px;
+}
+
+.address-modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  padding: 24px 14px;
+  background: rgba(1, 5, 10, 0.72);
+  backdrop-filter: blur(18px);
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.address-modal-overlay.show {
+  display: block;
+}
+
+.address-modal {
+  position: relative;
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 22px;
+}
+
+.close-address-modal {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 26px;
+  cursor: pointer;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .address-hero,
+  .address-card-top,
+  .default-row,
+  .label-row,
+  .form-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-actions,
+  .form-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .address-page {
+    padding-top: 18px;
+  }
+
+  .panel,
+  .address-card,
+  .form-panel,
+  .address-modal {
+    border-radius: 20px;
+  }
+
+  .address-hero,
+  .address-card,
+  .form-panel,
+  .address-modal {
+    padding: 16px 14px;
+  }
+
+  .form-section {
+    padding: 14px;
+  }
+
+  .hero-actions,
+  .address-actions,
+  .form-actions,
+  .address-actions form {
+    width: 100%;
+  }
+
+  .action-btn,
+  .address-actions .action-btn,
+  .address-actions form .action-btn,
+  .form-actions .action-btn {
+    width: 100%;
+  }
+
+  .address-modal-overlay {
+    padding: 12px;
+  }
+
+  .save-btn {
+    min-width: 0;
+  }
+}

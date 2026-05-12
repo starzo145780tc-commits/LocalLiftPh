@@ -1,0 +1,121 @@
+.product-form {
+  display: grid;
+  gap: 20px;
+}
+
+.shipping-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid rgba(187, 222, 251, 0.14);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.shipping-summary-copy {
+  display: grid;
+  gap: 6px;
+}
+
+.shipping-summary-copy strong {
+  color: #f5f9ff;
+}
+
+.shipping-summary-copy span {
+  color: #8fa7c4;
+}
+
+.shipping-open-btn {
+  flex-shrink: 0;
+}
+
+.shipping-modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  padding: 28px 16px;
+  background: rgba(1, 5, 10, 0.76);
+  backdrop-filter: blur(16px);
+  z-index: 1000;
+}
+
+.shipping-modal-overlay.show {
+  display: block;
+}
+
+.shipping-modal {
+  width: min(640px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+  padding: 24px;
+}
+
+.shipping-modal-header,
+.shipping-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.shipping-modal-header h3 {
+  margin: 10px 0 0;
+}
+
+.shipping-close-btn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #bbdefb;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.shipping-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.shipping-fee-preview {
+  display: grid;
+  gap: 8px;
+  padding: 18px;
+  border: 1px solid rgba(187, 222, 251, 0.14);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.shipping-fee-preview span,
+.shipping-fee-preview small {
+  color: #8fa7c4;
+}
+
+.shipping-fee-preview strong {
+  font-size: 1.8rem;
+  color: #f5f9ff;
+}
+
+@media (max-width: 720px) {
+  .shipping-summary,
+  .shipping-modal-header,
+  .shipping-modal-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .shipping-open-btn,
+  .shipping-modal-actions .table-action,
+  .shipping-modal-actions .page-action-btn {
+    width: 100%;
+  }
+
+  .shipping-modal-grid {
+    grid-template-columns: 1fr;
+  }
+}
